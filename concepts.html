@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Definitions and examples for understanding the research"
+    />
+    <title>Seven key HTTP concepts | Ulises Manriquez</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Consistent navigation and one shared stylesheet serve all six pages. -->
+    <header class="site-header"
+      ><div class="header-inner"
+        ><a class="brand" href="index.html"
+          >HTTP Research<span>Ulises Manriquez</span></a
+        ><nav aria-label="Main navigation"
+          ><ul
+            ><li><a href="index.html">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="modern-http.html">Modern HTTP</a></li>
+            <li
+              ><a href="concepts.html" aria-current="page">Key concepts</a></li
+            >
+            <li><a href="references.html">References</a></li>
+            <li><a href="about.html">About</a></li></ul
+          ></nav
+        ></div
+      ></header
+    >
+    <main id="main-content"
+      ><div class="page-heading"
+        ><p class="eyebrow">IT 3203 / Milestone 1</p
+        ><h1>Seven key HTTP concepts</h1
+        ><p class="intro">What the terms mean, with examples</p></div
+      >
+      <!-- Semantic sections organize the research into readable topics. -->
+      <section
+        ><h2>1. Request</h2
+        ><p
+          >A request is the message a browser sends to a server. The method says
+          what action it wants. GET, for example, asks for a representation of a
+          resource, such as a web page or image.</p
+        >><pre><code>GET /index.html HTTP/1.1
+Host: example.com</code></pre
+        ><p
+          >The example above has a request line and one header. A full message
+          follows the rules of the HTTP version being used.</p
+        ></section
+      >
+      <section
+        ><h2>2. Response</h2
+        ><p
+          >A response is what the server sends back. It tells the browser what
+          happened and may include the content it asked for. Status 200 means
+          success. Status 404 means the server couldn't find the resource.
+          Headers add information about the response and its content.</p
+        ></section
+      >
+      <section
+        ><h2>3. HTTPS</h2
+        ><p
+          >HTTPS is HTTP protected by TLS. If an address starts with https, the
+          browser uses a secured connection to access that resource.</p
+        ></section
+      >
+      <section
+        ><h2>4. TLS</h2
+        ><p
+          >Transport Layer Security protects data while it travels between
+          endpoints. It uses encryption, checks for tampering, and helps verify
+          identities. That protects the connection, but it doesn't mean
+          everything on the website is trustworthy.</p
+        ></section
+      >
+      <section
+        ><h2>5. Multiplexing</h2
+        ><p
+          >Multiplexing means several exchanges can share one connection using
+          separate streams. For example, a browser can ask for an image and a
+          stylesheet without waiting for one whole response before starting the
+          other.</p
+        ></section
+      >
+      <section
+        ><h2>6. Head-of-line blocking</h2
+        ><p
+          >Head-of-line blocking is when something slow at the front makes later
+          items wait. HTTP/1.1 pipelining needs responses in order. HTTP/2
+          removes that limit at the application level, but a lost TCP packet can
+          still hold up its streams.</p
+        ></section
+      >
+      <section
+        ><h2>7. QUIC</h2
+        ><p
+          >QUIC uses UDP to send reliable streams and includes TLS security.
+          HTTP/3 uses these streams so a delay in one doesn't cause the TCP
+          blocking that holds up other streams.</p
+        ><p class="source"
+          >See the
+          <a href="references.html">HTTP, TLS, and QUIC specifications</a> for
+          complete definitions.</p
+        ></section
+      >
+    </main>
+    <footer
+      ><p
+        >This is a class project for
+        <a href="https://ksuweb.github.io/IT3203/"
+          >IT 3203 Intro to Web Development</a
+        >.</p
+      >
+  </body>
+</html>

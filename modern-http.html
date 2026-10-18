@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="How newer protocols address overhead and network delays"
+    />
+    <title>Security and modern HTTP | Ulises Manriquez</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Consistent navigation and one shared stylesheet serve all six pages. -->
+    <header class="site-header"
+      ><div class="header-inner"
+        ><a class="brand" href="index.html"
+          >HTTP Research<span>Ulises Manriquez</span></a
+        ><nav aria-label="Main navigation"
+          ><ul
+            ><li><a href="index.html">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li
+              ><a href="modern-http.html" aria-current="page"
+                >Modern HTTP</a
+              ></li
+            >
+            <li><a href="concepts.html">Key concepts</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="about.html">About</a></li></ul
+          ></nav
+        ></div
+      ></header
+    >
+    <main id="main-content"
+      ><div class="page-heading"
+        ><p class="eyebrow">IT 3203 / Milestone 1</p
+        ><h1>Security and modern HTTP</h1
+        ><p class="intro"
+          >How newer versions reduce extra work and delays</p
+        ></div
+      >
+      <!-- Semantic sections organize the research into readable topics. -->
+      <section
+        ><h2>HTTPS and TLS</h2
+        ><p
+          >HTTPS uses Transport Layer Security (TLS) to protect the connection.
+          Encryption keeps other people from reading the data while it travels.
+          Integrity checks catch changes to the data, and certificates help the
+          browser check which server it's talking to. HTTPS can work with
+          different HTTP versions.</p
+        ><p class="source"
+          >Source:
+          <a href="https://www.rfc-editor.org/rfc/rfc8446"
+            >TLS 1.3 specification</a
+          >.</p
+        ></section
+      >
+      <section
+        ><h2>HTTP/2</h2
+        ><p
+          >With HTTP/2, messages travel as binary frames. Several streams can
+          use one connection at the same time. Compressed headers also cut down
+          on repeated information. There is still a limit, though: it uses TCP,
+          so one missing packet can hold up all the streams. RFC 9113 updates
+          the earlier HTTP/2 specification.</p
+        ><p class="source"
+          >Source:
+          <a href="https://www.rfc-editor.org/rfc/rfc9113">RFC 9113</a>.</p
+        ></section
+      >
+      <section
+        ><h2>QUIC and HTTP/3</h2
+        ><p
+          >QUIC sends data securely over UDP. HTTP/3 uses its streams for
+          requests and responses. If a packet is missing from one stream, the
+          other streams don't have to wait for that packet to keep receiving
+          data. Congestion can still slow the connection down.</p
+        ><p
+          >QUIC can keep a connection going when a device changes networks. It
+          can also take fewer back-and-forth exchanges to get connected in some
+          cases. How much this helps depends on the network and the software. It
+          won't make every page faster.</p
+        ><p class="source"
+          >Sources:
+          <a href="https://www.rfc-editor.org/rfc/rfc9000">RFC 9000</a> and
+          <a href="https://www.rfc-editor.org/rfc/rfc9114">RFC 9114</a>.</p
+        ></section
+      >
+      <section
+        ><h2>Version comparison</h2
+        ><div class="table-wrap"
+          ><table
+            ><caption>Transport and main improvements</caption
+            ><thead
+              ><tr
+                ><th scope="col">Version</th><th scope="col">Transport</th
+                ><th scope="col">Main change</th></tr
+              ></thead
+            ><tbody
+              ><tr
+                ><th scope="row">HTTP/1.1</th><td>TCP</td
+                ><td>Persistent connections with ordered responses.</td></tr
+              ><tr
+                ><th scope="row">HTTP/2</th><td>TCP</td
+                ><td>Concurrent streams and compressed headers.</td></tr
+              ><tr
+                ><th scope="row">HTTP/3</th><td>QUIC over UDP</td
+                ><td
+                  >Independent stream delivery with integrated security.</td
+                ></tr
+              ></tbody
+            ></table
+          ></div
+        ></section
+      >
+      <section
+        ><h2>Future directions</h2
+        ><p
+          >My research also looks at WebTransport and post-quantum cryptography.
+          WebTransport gives web apps more ways to communicate. Post-quantum
+          algorithms aim to protect against future quantum computers that could
+          break widely used public-key encryption. These changes are about the
+          web platform and its security. They aren't an announced HTTP/4
+          standard.</p
+        ><p
+          >Usage numbers can be confusing if the samples come from different
+          places. Check the network and the date before comparing them. Numbers
+          from different networks and dates don't show one trend over time.
+          Also, the percentage of requests isn't the same thing as the
+          percentage of websites.</p
+        ><p class="source"
+          >Further reading:
+          <a href="https://www.w3.org/TR/webtransport/">WebTransport</a> and
+          <a
+            href="https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved"
+            >NIST's 2024 standards announcement</a
+          >.</p
+        ></section
+      >
+    </main>
+    <footer
+      ><p
+        >This is a class project for
+        <a href="https://ksuweb.github.io/IT3203/"
+          >IT 3203 Intro to Web Development</a
+        >.</p
+      >
+  </body>
+</html>

@@ -1,17 +1,87 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>My Website</title>
-<style>
-  img {
-    width: 100%;
-    height: auto;
-  }  
-</style>
-</head>
-
-<body>
-    <img src="Images/images.png">
-<p>Hello my name is Ulises and welcome to my website!</p>
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A research website by Ulises Manriquez" />
+    <title>HTTP: The Protocol That Built the Web | Ulises Manriquez</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Consistent navigation and one shared stylesheet serve all six pages. -->
+    <header class="site-header"
+      ><div class="header-inner"
+        ><a class="brand" href="index.html"
+          >HTTP Research<span>Ulises Manriquez</span></a
+        ><nav aria-label="Main navigation"
+          ><ul
+            ><li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="modern-http.html">Modern HTTP</a></li>
+            <li><a href="concepts.html">Key concepts</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="about.html">About</a></li></ul
+          ></nav
+        ></div
+      ></header
+    >
+    <main id="main-content"
+      ><div class="page-heading"
+        ><p class="eyebrow">IT 3203 / Milestone 1</p
+        ><h1>HTTP: The Protocol That Built the Web</h1
+        ><p class="intro">A research website by Ulises Manriquez</p></div
+      >
+      <!-- Semantic sections organize the research into readable topics. -->
+      <section
+        ><h2>Overview</h2
+        ><p
+          >HTTP stands for Hypertext Transfer Protocol. When you visit a
+          website, your browser sends a request to a server. The server sends a
+          response back. HTTP sets the rules for that exchange, including the
+          status information.</p
+        ><p
+          >For Assignment 1, I researched how HTTP changed over time. This site
+          covers the early web, HTTP/1.1, HTTPS, HTTP/2, and HTTP/3. You can
+          read about each version and the problems it was meant to fix.</p
+        ></section
+      >
+      <section
+        ><h2>Key terms</h2
+        ><p
+          >Request, response, HTTPS, TLS, multiplexing, head-of-line blocking,
+          and QUIC. The <a href="concepts.html">key concepts page</a> explains
+          each term with examples.</p
+        ></section
+      >
+      <section
+        ><h2>Table of contents</h2
+        ><ol class="contents"
+          ><li
+            ><a href="history.html">HTTP history</a
+            ><p>Early web communication, HTTP/1.0, HTTP/1.1, and SPDY.</p></li
+          ><li
+            ><a href="modern-http.html">Modern HTTP</a
+            ><p>Security, HTTP/2, and HTTP/3 over QUIC.</p></li
+          ><li
+            ><a href="concepts.html">Key concepts</a
+            ><p>Seven ideas that explain the protocol.</p></li
+          ><li
+            ><a href="references.html">References and resources</a
+            ><p>Original standards and further reading.</p></li
+          ><li
+            ><a href="about.html">About</a
+            ><p>The author and purpose of this class project.</p></li
+          ></ol
+        ></section
+      >
+    </main>
+    <footer
+      ><p
+        >This is a class project for
+        <a href="https://ksuweb.github.io/IT3203/"
+          >IT 3203 Intro to Web Development</a
+        >.</p
+      >
+  </body>
 </html>

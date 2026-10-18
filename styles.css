@@ -1,0 +1,226 @@
+/* Element selectors set the shared typography, colors, and spacing. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f6f7f9;
+  color: #000;
+  font:
+    17px/1.7 Arial,
+    Helvetica,
+    sans-serif;
+}
+a {
+  color: #000;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  color: #000;
+  text-decoration-thickness: 2px;
+}
+a:focus-visible {
+  outline: 3px solid #d98c32;
+  outline-offset: 4px;
+}
+h1,
+h2 {
+  color: #000;
+  line-height: 1.2;
+}
+h1 {
+  max-width: 800px;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin: 0.4rem 0 1rem;
+  letter-spacing: -0.035em;
+}
+h2 {
+  font-size: 1.45rem;
+  margin-top: 0;
+}
+p {
+  margin: 0 0 1rem;
+}
+li {
+  margin-bottom: 0.6rem;
+}
+section {
+  margin-bottom: 2.5rem;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+figure {
+  margin: 0;
+}
+figcaption {
+  font-size: 0.85rem;
+  color: #000;
+  padding-top: 0.7rem;
+}
+/* Class selectors style reusable sections; flex lets navigation wrap. */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #d7dfe6;
+}
+.header-inner {
+  max-width: 1120px;
+  margin: auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+.brand span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: normal;
+  color: #000;
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+nav li {
+  margin: 0;
+}
+nav a {
+  display: block;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-radius: 3px;
+}
+nav a:hover,
+nav a[aria-current="page"] {
+  background: #e6eef4;
+  color: #000;
+}
+.page-heading {
+  padding-bottom: 2rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 2px solid #cbd9e4;
+}
+.eyebrow {
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+.intro {
+  font-size: 1.15rem;
+  color: #000;
+}
+.contents {
+  padding-left: 1.5rem;
+}
+.contents li {
+  padding: 0.4rem 0;
+}
+.contents a {
+  font-weight: bold;
+}
+.contents p,
+.source {
+  color: #000;
+  font-size: 0.95rem;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background: #fff;
+}
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 0.75rem;
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.85rem;
+  border: 1px solid #d2dce5;
+}
+thead {
+  background: #e6eef4;
+}
+pre {
+  background: #e8eef3;
+  border-left: 4px solid #155c86;
+  padding: 1rem;
+  overflow-x: auto;
+}
+/* Grid places the author text beside the original welcome image. */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+footer {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 2rem;
+  border-top: 1px solid #cbd9e4;
+  font-size: 0.85rem;
+  color: #000;
+}
+footer p {
+  margin-bottom: 0.3rem;
+}
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  background: #fff;
+  padding: 0.7rem;
+  z-index: 10;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+/* An ID selector sets the main reading area. */
+#main-content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 3rem 2rem;
+}
+@media (max-width: 700px) {
+  .header-inner {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  #main-content {
+    padding: 2rem 1rem;
+  }
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+  nav a {
+    padding: 0.4rem 0.5rem;
+  }
+  footer {
+    margin: 0 1rem;
+    padding: 1.5rem 0;
+  }
+}

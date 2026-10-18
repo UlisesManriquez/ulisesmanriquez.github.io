@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="How a simple document protocol grew with the web"
+    />
+    <title>The evolution of HTTP | Ulises Manriquez</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Consistent navigation and one shared stylesheet serve all six pages. -->
+    <header class="site-header"
+      ><div class="header-inner"
+        ><a class="brand" href="index.html"
+          >HTTP Research<span>Ulises Manriquez</span></a
+        ><nav aria-label="Main navigation"
+          ><ul
+            ><li><a href="index.html">Home</a></li>
+            <li><a href="history.html" aria-current="page">History</a></li>
+            <li><a href="modern-http.html">Modern HTTP</a></li>
+            <li><a href="concepts.html">Key concepts</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="about.html">About</a></li></ul
+          ></nav
+        ></div
+      ></header
+    >
+    <main id="main-content"
+      ><div class="page-heading"
+        ><p class="eyebrow">IT 3203 / Milestone 1</p
+        ><h1>The evolution of HTTP</h1
+        ><p class="intro"
+          >How a simple document protocol grew with the web</p
+        ></div
+      >
+      <!-- Semantic sections organize the research into readable topics. -->
+      <section
+        ><h2>The early web</h2
+        ><p
+          >In 1989, Tim Berners-Lee proposed a way to manage information at
+          CERN. His idea brought hypertext and internet networking together.
+          HTTP, HTML, and URLs became parts of the system people used to share
+          web pages.</p
+        ><p
+          >The early version, later called HTTP/0.9, didn't have much to it. A
+          browser sent a GET request, and the server sent back an HTML document.
+          It didn't have the headers or status information that came later.</p
+        ><p class="source"
+          >Sources:
+          <a href="https://www.w3.org/History/1989/proposal.html"
+            >Berners-Lee's proposal</a
+          >
+          and <a href="https://www.rfc-editor.org/rfc/rfc1945">RFC 1945</a>.</p
+        ></section
+      >
+      <section
+        ><h2>HTTP/1.0 and HTTP/1.1</h2
+        ><p
+          >HTTP/1.0 added headers and status codes, along with support for
+          different kinds of content. Its specification came out in 1996. Each
+          request usually needed a separate connection. A page with many files
+          could end up needing many connections just to load.</p
+        ><p
+          >HTTP/1.1 kept a connection open by default instead of needing a new
+          one for every exchange. Its first standard came out in 1997, followed
+          by RFC 2616 in 1999. Another addition was chunked transfer encoding.
+          That lets a server send content in pieces before it knows the full
+          length.</p
+        ><p
+          >Pipelining let requests go out without waiting for each response, but
+          the responses still had to come back in order. A slow response could
+          make the others wait. Browsers often got around this by opening
+          several connections at once.</p
+        ></section
+      >
+      <section
+        ><h2>Selected milestones</h2
+        ><div class="table-wrap"
+          ><table
+            ><caption>HTTP development timeline</caption
+            ><thead
+              ><tr
+                ><th scope="col">Year</th><th scope="col">Development</th
+                ><th scope="col">Significance</th></tr
+              ></thead
+            ><tbody
+              ><tr
+                ><th scope="row">1989</th><td>Web proposal</td
+                ><td>Connected hypertext with networked information.</td></tr
+              ><tr
+                ><th scope="row">1996</th><td>HTTP/1.0 specification</td
+                ><td>Documented headers, methods, and status codes.</td></tr
+              ><tr
+                ><th scope="row">1997</th><td>HTTP/1.1 specification</td
+                ><td>Standardized connection reuse.</td></tr
+              ><tr
+                ><th scope="row">2009</th><td>SPDY experiment</td
+                ><td>Explored multiplexing and header compression.</td></tr
+              ><tr
+                ><th scope="row">2015</th><td>HTTP/2 standard</td
+                ><td>Introduced binary framing and concurrent streams.</td></tr
+              ><tr
+                ><th scope="row">2021</th><td>QUIC standard</td
+                ><td>Specified secure transport over UDP.</td></tr
+              ><tr
+                ><th scope="row">2022</th><td>HTTP/3 standard</td
+                ><td>Mapped HTTP exchanges onto QUIC.</td></tr
+              ></tbody
+            ></table
+          ></div
+        ></section
+      >
+      <section
+        ><h2>SPDY and HTTP/2</h2
+        ><p
+          >Google tried multiplexing and compressed headers in its SPDY
+          experiment to reduce delays. These ideas helped shape HTTP/2. The
+          meaning of requests and responses stayed the same, even though the way
+          they traveled changed.</p
+        ><p class="source"
+          >Further reading:
+          <a href="https://www.chromium.org/spdy/spdy-whitepaper/"
+            >SPDY white paper</a
+          >, <a href="https://www.rfc-editor.org/rfc/rfc2068">RFC 2068</a>, and
+          <a href="https://www.rfc-editor.org/rfc/rfc7540">RFC 7540</a>.</p
+        ><a href="modern-http.html">Continue to modern HTTP</a></section
+      >
+    </main>
+    <footer
+      ><p
+        >This is a class project for
+        <a href="https://ksuweb.github.io/IT3203/"
+          >IT 3203 Intro to Web Development</a
+        >.</p
+      >
+  </body>
+</html>
