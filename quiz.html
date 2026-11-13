@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Test your understanding of HTTP with a timed ten-question self-assessment.">
+  <title>HTTP self-assessment | Ulises Manriquez</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">HTTP Research<span>Ulises Manriquez</span></a>
+      <nav aria-label="Main navigation"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="modern-http.html">Modern HTTP</a></li>
+        <li><a href="concepts.html">Key concepts</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="references.html">References</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="page-heading">
+      <p class="eyebrow">IT 3203 / Milestone 2</p>
+      <h1>Check your HTTP knowledge</h1>
+      <p class="intro">A self-assessment on requests, security, and HTTP versions.</p>
+    </div>
+    <section aria-labelledby="instructions-title">
+      <h2 id="instructions-title">Before you start</h2>
+      <p>Read the <a href="history.html">history</a>, <a href="modern-http.html">modern HTTP</a>, and <a href="concepts.html">key concepts</a> pages first. Then answer ten questions in ten minutes.</p>
+      <p>Each question is worth 10 points. A score of 70 out of 100 passes. For the checkbox question, select every correct answer and no incorrect answers to earn the points. Blank answers earn 0 points. Capitalization and extra spaces do not affect text answers.</p>
+      <p>The timer starts when you choose Start quiz. At 0:00, your current answers are submitted automatically. Your answers stay in this page and are not sent to a server.</p>
+      <button type="button" id="start-quiz">Start quiz</button>
+    </section>
+    <noscript><p class="notice">Enable JavaScript to use this quiz and its timer.</p></noscript>
+    <!-- The timer is not a live region, so screen readers do not announce every second. -->
+    <div id="quiz-status" class="quiz-status" hidden>
+      <span>Time remaining: <strong id="timer" role="timer" aria-label="Time remaining">10:00</strong></span>
+      <span id="progress">0 of 10 answered</span>
+    </div>
+    <p id="time-warning" class="notice" role="status"></p>
+    <section id="results" aria-labelledby="results-title" tabindex="-1" hidden>
+      <h2 id="results-title">Your results</h2>
+      <p id="summary"></p>
+      <p id="time-spent"></p>
+      <p>Review the answer and explanation under each question below.</p>
+    </section>
+    <!-- JavaScript builds labeled HTML form controls from the question data. -->
+    <form id="quiz-form" hidden novalidate>
+      <div id="questions"></div>
+      <div class="quiz-actions">
+        <button type="submit" id="submit-quiz">Submit answers</button>
+        <button type="button" id="reset-quiz" class="secondary">Reset quiz</button>
+      </div>
+    </form>
+  </main>
+  <footer><p>This is a class project for <a href="https://ksuweb.github.io/IT3203/">IT 3203 Intro to Web Development</a>.</p></footer>
+</body>
+</html>

@@ -224,3 +224,11 @@ footer p {
     padding: 1.5rem 0;
   }
 }
+
+/* Milestone 2: shared accents connect the quiz with the research pages. */
+.site-header { border-top: 4px solid #155c86; }
+h2 { color: #154d6e; }
+h3 { font-size: 1.1rem; line-height: 1.4; margin: 1.6rem 0 .6rem; }
+nav a:hover, nav a[aria-current="page"] { box-shadow: inset 0 -2px #155c86; }
+.page-heading { border-bottom-color: #9bb8ce; }
+#main-content > section { padding-bottom: .5rem; }

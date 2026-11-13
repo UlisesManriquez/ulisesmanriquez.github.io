@@ -26,14 +26,14 @@
               ><a href="concepts.html" aria-current="page">Key concepts</a></li
             >
             <li><a href="references.html">References</a></li>
-            <li><a href="about.html">About</a></li></ul
+            <li><a href="quiz.html">Quiz</a></li> <li><a href="about.html">About</a></li></ul
           ></nav
         ></div
       ></header
     >
     <main id="main-content"
       ><div class="page-heading"
-        ><p class="eyebrow">IT 3203 / Milestone 1</p
+        ><p class="eyebrow">IT 3203 / Milestone 2</p
         ><h1>Seven key HTTP concepts</h1
         ><p class="intro">What the terms mean, with examples</p></div
       >
@@ -44,7 +44,7 @@
           >A request is the message a browser sends to a server. The method says
           what action it wants. GET, for example, asks for a representation of a
           resource, such as a web page or image.</p
-        >><pre><code>GET /index.html HTTP/1.1
+        ><pre><code>GET /index.html HTTP/1.1
 Host: example.com</code></pre
         ><p
           >The example above has a request line and one header. A full message
@@ -106,7 +106,21 @@ Host: example.com</code></pre
           complete definitions.</p
         ></section
       >
-    </main>
+    <section aria-labelledby="practice-title">
+<h2 id="practice-title">HTTP in practice</h2>
+<p>A page can require several HTTP exchanges. The browser first requests the HTML, then requests linked files such as this site's stylesheet and JavaScript. Each response has its own status and headers.</p>
+<h3>Read a response</h3>
+<pre><code>HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Cache-Control: max-age=3600</code></pre>
+<p>This simplified example shows a successful response. Content-Type describes the representation. Cache-Control allows a cached response to remain fresh for 3,600 seconds. A real response also needs appropriate message framing and other headers.</p>
+<h3>Status code groups</h3>
+<ul><li>2xx: the request succeeded, such as 200 OK.</li><li>3xx: redirection or another follow-up action, such as 301 Moved Permanently.</li><li>4xx: a client error, such as 404 Not Found.</li><li>5xx: a server error, such as 500 Internal Server Error.</li></ul>
+<p>A cache can reuse a stored response instead of downloading it again. When a stored response needs validation, an ETag can help the server determine whether the representation has changed. A 304 Not Modified response lets the client reuse the stored representation.</p>
+<p class="source">Sources: <a href="https://www.rfc-editor.org/rfc/rfc9110">RFC 9110: HTTP Semantics</a> and <a href="https://www.rfc-editor.org/rfc/rfc9111">RFC 9111: HTTP Caching</a>.</p>
+<p>Ready to review? Take the <a href="quiz.html">HTTP self-assessment</a>.</p>
+</section>
+</main>
     <footer
       ><p
         >This is a class project for
@@ -114,5 +128,6 @@ Host: example.com</code></pre
           >IT 3203 Intro to Web Development</a
         >.</p
       >
-  </body>
+  </footer>
+</body>
 </html>
