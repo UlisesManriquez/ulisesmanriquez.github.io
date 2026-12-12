@@ -173,7 +173,7 @@ pre {
 /* Grid places the author text beside the original welcome image. */
 .about-layout {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: 2rem;
   align-items: start;
 }
@@ -205,6 +205,7 @@ footer p {
   margin: auto;
   padding: 3rem 2rem;
 }
+/* Keep the full menu visible and give links larger touch targets on narrow screens. */
 @media (max-width: 700px) {
   .header-inner {
     padding: 1rem;
@@ -216,8 +217,14 @@ footer p {
   .about-layout {
     grid-template-columns: 1fr;
   }
+  .header-inner nav {
+    width: 100%;
+  }
   nav a {
-    padding: 0.4rem 0.5rem;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.45rem 0.65rem;
   }
   footer {
     margin: 0 1rem;

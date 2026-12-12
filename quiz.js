@@ -147,7 +147,7 @@ function finishQuiz(timedOut = false) {
  startButton.textContent = "Quiz completed";
  results.hidden = false;
  results.focus();
- results.scrollIntoView({behavior:"smooth", block:"start"});
+ results.scrollIntoView({block: "start"});
 }
 function resetQuiz() {
  window.clearInterval(timerId);
